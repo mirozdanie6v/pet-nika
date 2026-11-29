@@ -18,13 +18,9 @@ Recorded from the public interface on 2026-11-30 (Asia/Bangkok). This browsing w
 
 ## System overview
 
-```mermaid
-flowchart LR
-  A[Approved HTML prototype] --> B[Exact source sync]
-  B --> C[Public interface]
-  C --> D[Client and admin flows]
-  D --> E[Browser-local state]
-```
+![pet-nika system overview](https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/architecture/pet-nika.svg)
+
+[Editable Mermaid source](https://github.com/mirozdanie6v/viiversion/blob/main/docs/assets/architecture/pet-nika.mmd)
 
 **Local verification:** `npm run typecheck` · `npm run lint` · `npm run build` · `npm run check:vinext`
 
