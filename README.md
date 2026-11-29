@@ -8,6 +8,14 @@
 
 <p><a href="https://pet-nika.viiversion.com/"><img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/viiversion/site_assets/cases/pet-nika.webp" width="680" alt="PET NIKA product screenshot"></a></p>
 
+## Recorded walkthrough
+
+[![Recorded pet-nika interface](https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/demos/pet-nika.webp)](https://github.com/mirozdanie6v/viiversion/blob/main/docs/assets/demos/pet-nika.gif)
+
+[Open the short animation](https://github.com/mirozdanie6v/viiversion/blob/main/docs/assets/demos/pet-nika.gif) · [Scenario and recording notes](https://github.com/mirozdanie6v/viiversion/tree/main/docs/assets/demos)
+
+Recorded from the public interface on 2026-11-30 (Asia/Bangkok). This browsing walkthrough stops before submitting customer data, bookings or payments. The static preview keeps animation downloads optional.
+
 ## System overview
 
 ```mermaid
