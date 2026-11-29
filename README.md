@@ -18,7 +18,7 @@ Recorded from the public interface on 2026-11-30 (Asia/Bangkok). This browsing w
 
 ## System overview
 
-<img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/architecture/pet-nika.png" width="936" alt="pet-nika system overview">
+<img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/architecture/pet-nika.png?v=20261130.2" width="936" alt="pet-nika system overview">
 
 [Editable Mermaid source](https://github.com/mirozdanie6v/viiversion/blob/main/docs/assets/architecture/pet-nika.mmd)
 
