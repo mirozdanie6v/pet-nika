@@ -1,4 +1,28 @@
+![pet-nika — VIIVERSION engineering portfolio](https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/main/docs/assets/pet-nika-cover.svg)
+
 # PET NIKA
+
+**Public interactive prototype** — Veterinary client and admin experiences, pet profiles, appointment requests and multilingual UI. Current state is browser-local, not a live clinic backend.
+
+[![GitHub Actions CI](https://github.com/mirozdanie6v/pet-nika/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mirozdanie6v/pet-nika/actions/workflows/ci.yml) · [Open application](https://pet-nika.viiversion.com/) · [Engineering portfolio](https://github.com/mirozdanie6v/viiversion) · [Engineering standards](https://github.com/mirozdanie6v/viiversion/blob/main/docs/engineering-handbook.md)
+
+<p><a href="https://pet-nika.viiversion.com/"><img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/viiversion/site_assets/cases/pet-nika.webp" width="680" alt="PET NIKA product screenshot"></a></p>
+
+## System overview
+
+```mermaid
+flowchart LR
+  A[Approved HTML prototype] --> B[Exact source sync]
+  B --> C[Public interface]
+  C --> D[Client and admin flows]
+  D --> E[Browser-local state]
+```
+
+**Local verification:** `npm run typecheck` · `npm run lint` · `npm run build` · `npm run check:vinext`
+
+[Workflow history](https://github.com/mirozdanie6v/pet-nika/actions) · [Security contact](https://github.com/mirozdanie6v/viiversion/blob/main/SECURITY.md)
+
+---
 
 Production-oriented migration of the approved PET NIKA HTML prototype to **Next.js + TypeScript + React App Router**, prepared for **Cloudflare Workers via vinext**.
 
