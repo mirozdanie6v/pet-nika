@@ -111,3 +111,9 @@ No D1/KV/R2 bindings are added yet because the current product is demo-first and
 - Telegram / WhatsApp / Zalo notifications
 - real appointment availability and clinic staff
 - audit logs and consent/privacy layer
+
+
+<!-- viiversion-case-library -->
+## Portfolio case
+
+[Product purpose, user journey and engineering evidence](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/pet-nika.md) · [All VIIVERSION cases](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md)
