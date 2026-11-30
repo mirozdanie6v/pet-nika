@@ -10,6 +10,9 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:static": "node scripts/build-static.mjs",
+    "preview:static": "npm run build:static && wrangler dev --config wrangler.static.jsonc",
+    "deploy:static": "npm run build:static && wrangler deploy --config wrangler.static.jsonc",
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",

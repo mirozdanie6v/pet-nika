@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pet-nika",
+  "compatibility_date": "2026-08-26",
+  "routes": [{ "pattern": "pet-nika.viiversion.com", "zone_name": "viiversion.com", "custom_domain": true }],
+  "assets": {
+    "directory": "./out",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

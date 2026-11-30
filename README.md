@@ -103,6 +103,25 @@ For a local interactive login use `npx wrangler login`. In CI use Cloudflare bui
 
 No D1/KV/R2 bindings are added yet because the current product is demo-first and uses browser state only.
 
+## Cloudflare Free static build (VII-216)
+
+`npm run build:static` exports the Next.js `/miniapp` route and places the approved
+`public/index.html` byte-for-byte at `out/index.html`. The root redirect generated
+by Next is replaced only in build output, preventing an `/index.html` redirect
+loop. Canonical UX/UI source, demo data and client components are unchanged.
+
+`npm run preview:static` serves it through local Wrangler. `npm run deploy:static`
+explicitly targets the existing `pet-nika` Worker/domain with an assets-only config,
+no server entrypoint and no D1/R2 bindings. Existing vinext deploy workflows remain
+unchanged; this change does not publish or switch production automatically.
+
+Validation on 1 December 2026: Next static export, TypeScript and Wrangler dry run
+(49 assets, no bindings) PASS. Local workerd/Chromium at 390×844 and 1280×900:
+root/index approved byte parity, language/navigation, `/miniapp` language retention
+after reload, admin role switch and missing path 404 PASS. Zero browser errors or
+external writes; external scripts were stubbed. Real Telegram mobile acceptance
+and Free staging remain separate checks. CI includes independent static validation.
+
 ## Future production integrations
 
 - real auth / staff roles
